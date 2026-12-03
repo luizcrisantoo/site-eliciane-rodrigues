@@ -1,0 +1,9 @@
+/* Paleta da Florescer: chocolate e rosé da marca */
+:root {
+  --brand: #7a3b2e; --brand-strong: #663126; --brand-deep: #4f261d; --gold: #f4e2da; --accent: #c98a74; --wine: #2b1510; --wine-deep: #1d0e0a;
+  --bg-1: #fcf9f8; --bg-2: #f7eeea; --bg-3: #edded7; --bg-4: #663126; --bg-5: #552920; --bg-6: #4f261d; --bg-7: #361a14;
+  --text: #2a1f1c; --text-muted: #5f4f4a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ecd8cf; --line: #efe4df;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
